@@ -1,0 +1,17 @@
+{
+  "$schema": "https://claude.ai/schemas/plugin.json",
+  "name": "game-design-lab",
+  "version": "1.0.0",
+  "description": "設計、審查與改善數位遊戲、桌遊、活動與激勵方案。先用離線 Python 工具檢查規則與改版差異，再依機制卡規劃試玩。",
+  "author": {
+    "name": "William Chao"
+  },
+  "repository": "https://github.com/wm4n/skill-registry",
+  "keywords": [
+    "game-design",
+    "playtesting",
+    "tabletop",
+    "gamification",
+    "balance"
+  ]
+}

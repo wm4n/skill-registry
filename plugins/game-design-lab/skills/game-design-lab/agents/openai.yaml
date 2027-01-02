@@ -1,0 +1,4 @@
+interface:
+  display_name: "遊戲設計實驗室"
+  short_description: "設計或審查遊戲、桌遊和活動，驗證規則並比較改版前後的效果"
+  default_prompt: "用 $game-design-lab 審查這個遊戲，先重現問題，提出最小改法和改版後的驗證方式。"

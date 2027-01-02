@@ -1,0 +1,43 @@
+{
+  "title": "修補小站",
+  "medium": "incentive",
+  "audience": "自願參加知識庫維護的 30 位社群成員",
+  "goal": "增加一週內能被其他人照著操作的修訂。",
+  "players": 30,
+  "group_size": 1,
+  "strategies": [
+    "progress",
+    "rewards",
+    "choice"
+  ],
+  "loop": {
+    "action": "每人可挑一篇失效教學，提交修訂，邀請同儕重做步驟。每週開放兩次 15 分鐘時段。",
+    "feedback": "同儕依相同清單確認，通過才記一次，顯示個人進度。每次獲一張 20 元抵用券，每人最多兩張。",
+    "end": "一週結束後結算兩個時段的成果，私下通知，無公開排名。"
+  },
+  "session": {
+    "setup_s": 180,
+    "rounds": 2,
+    "round_s": 900,
+    "wrap_s": 120,
+    "limit_s": 2400
+  },
+  "reward": {
+    "unit_cost": 20,
+    "per_person_cap": 2,
+    "budget": 1200,
+    "opt_out": "隨時退出且保留已得抵用券，不影響社群權限。",
+    "abuse_control": "同篇只計一次，作者不得自審，抽查互相灌票的修訂。"
+  },
+  "trial": {
+    "metric": "至少完成一篇經同儕重做成功之修訂的報名者比例",
+    "unit": "報名者，依過去經驗分層後隨機分組",
+    "window": "報名後七日",
+    "control": "私訊顯示已通過篇數",
+    "variant": "相同抵用券與通過訊息，另顯示距每週兩篇上限還差幾篇",
+    "min_per_arm": 15,
+    "min_gain_pp": 10,
+    "guardrail": "有修訂因錯誤而被撤回的報名者比例",
+    "max_harm_pct": 10
+  }
+}

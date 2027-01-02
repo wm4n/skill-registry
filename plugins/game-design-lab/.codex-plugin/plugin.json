@@ -1,0 +1,25 @@
+{
+  "name": "game-design-lab",
+  "version": "1.0.0",
+  "description": "設計、審查與改善數位遊戲、桌遊、活動與激勵方案。先用離線 Python 工具檢查規則與改版差異，再依機制卡規劃試玩。",
+  "author": {
+    "name": "William Chao"
+  },
+  "repository": "https://github.com/wm4n/skill-registry",
+  "keywords": [
+    "game-design",
+    "playtesting",
+    "tabletop",
+    "gamification",
+    "balance"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "遊戲設計實驗室",
+    "shortDescription": "設計、審查與改善數位遊戲、桌遊、活動與激勵方案。先用離線 Python 工具檢查規則與改版差異，再依機制卡規劃試玩。",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "審查這個遊戲，先找出可重現的問題，再提出最小改法與驗證方式。"
+    ]
+  }
+}
