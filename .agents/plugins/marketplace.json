@@ -1,0 +1,20 @@
+{
+  "name": "wm4n-skill-registry",
+  "interface": {
+    "displayName": "wm4n Skill Registry"
+  },
+  "plugins": [
+    {
+      "name": "game-design-lab",
+      "source": {
+        "source": "local",
+        "path": "./plugins/game-design-lab"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

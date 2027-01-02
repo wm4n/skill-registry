@@ -18,6 +18,7 @@ claude plugins marketplace add wm4n/skill-registry
 
 | Skill | Description |
 |-------|-------------|
+| [`game-design-lab`](plugins/game-design-lab/README.md) | 獨立的 Claude Code 與 Codex plugin，用於遊戲、桌遊、活動與激勵方案的設計、審查及改版驗證。需 Python 3.9 以上，無須 API 金鑰。 |
 | `jira-fetch` | Fetch a JIRA issue and output structured markdown. Supports Atlassian Cloud Basic Auth. |
 | `learn-from-repo` | Build a team knowledge base from a repo's merged PRs (with linked Jira tickets and GitHub issues) — extracts business logic, architecture decisions, and lessons-learnt into `docs/knowledge/`, with human confirmation before every write. |
 | `task-splitter` | 判斷功能需求是否過大並遞迴拆成 right-sized 子任務。用 INVEST + rubric 判大小、vertical slice 拆分、多平台採 contract-first，每個葉任務含 Gherkin 驗收與 artifact 串接契約（DAG），交棒 `writing-plans`。 |

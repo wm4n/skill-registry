@@ -1,0 +1,44 @@
+{
+  "title": "霧港信號塔",
+  "medium": "digital",
+  "audience": "首次遊玩的單人解謎玩家",
+  "goal": "看懂信號後，能獨立判斷新航線的安全方向。",
+  "players": 1,
+  "group_size": 1,
+  "strategies": [
+    "mechanics",
+    "retrieval",
+    "choice"
+  ],
+  "loop": {
+    "action": "每輪短暫顯示兩種燈號及對應方向。遮住說明後，玩家選一條航線並依燈號轉向。",
+    "feedback": "顯示船隻實際航跡與正確轉向，抵達得 1 分，擱淺得 0 分。下一輪可改選航線。",
+    "end": "六輪後結算，至少 4 分點亮燈塔。未達標可看航跡重試。"
+  },
+  "session": {
+    "setup_s": 30,
+    "rounds": 6,
+    "round_s": 45,
+    "wrap_s": 30,
+    "limit_s": 360
+  },
+  "scoring": {
+    "rule": "at_least",
+    "target": 4,
+    "deltas": [
+      0,
+      1
+    ]
+  },
+  "trial": {
+    "metric": "隔天在無提示的新航線上首次轉向正確的玩家比例",
+    "unit": "玩家，未回測計未成功",
+    "window": "結束後 24 至 30 小時",
+    "control": "轉向時保留燈號說明",
+    "variant": "轉向時遮住燈號說明，作答後兩組都回看解答",
+    "min_per_arm": 20,
+    "min_gain_pp": 10,
+    "guardrail": "中途退出的玩家比例",
+    "max_harm_pct": 15
+  }
+}

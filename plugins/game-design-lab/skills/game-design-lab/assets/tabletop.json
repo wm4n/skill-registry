@@ -1,0 +1,36 @@
+{
+  "title": "潮汐郵局",
+  "medium": "tabletop",
+  "audience": "能讀方向符號的四人家庭或朋友",
+  "goal": "讓不同座位的玩家都能影響團隊的決策。",
+  "players": 12,
+  "group_size": 4,
+  "kits": 3,
+  "strategies": [
+    "hidden-info",
+    "mechanics"
+  ],
+  "loop": {
+    "action": "每桌備東南西北各兩張的牌堆、方向盤、八枚信物。洗牌後每輪一人輪值掌舵，下一位私看頂牌，只能提示東西軸或南北軸。掌舵者看已翻開的牌後選方向。",
+    "feedback": "翻牌留在桌上，方向正確就收一枚信物，否則不收。順時針輪替掌舵者。",
+    "end": "八張用完即結算，共收五枚以上全桌成功。"
+  },
+  "session": {
+    "setup_s": 180,
+    "rounds": 8,
+    "round_s": 60,
+    "wrap_s": 120,
+    "limit_s": 900
+  },
+  "trial": {
+    "metric": "四位都至少一次自行說出選向理由的桌次比例",
+    "unit": "每桌只玩一次，按桌分派版本",
+    "window": "一局八輪，觀察員逐輪勾選",
+    "control": "提示者固定，掌舵角色由另外三人自行協商",
+    "variant": "提示者和掌舵者每輪一起輪替",
+    "min_per_arm": 6,
+    "min_gain_pp": 15,
+    "guardrail": "有玩家被越俎代庖而無法完成自己回合的桌次比例",
+    "max_harm_pct": 20
+  }
+}
